@@ -36,3 +36,8 @@ This project was developed as an exploration of AI-powered automation and intell
 ### AI Gmail Email Assistant
 
 ![AI Gmail Email Assistant](screenshot1.jpeg)
+### Agent Configuration
+![Agent Configuration](Screenshot%202026-12-27%20212204.png)
+
+### Agent Instructions
+![Agent Instructions](Screenshot%202026-12-27%20212235.png)
