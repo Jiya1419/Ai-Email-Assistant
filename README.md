@@ -30,3 +30,9 @@ Personal AI Project | AI Automation
 ## 📌 About
 
 This project was developed as an exploration of AI-powered automation and intelligent email assistance.
+
+## 📸 Project Screenshots
+
+### AI Gmail Email Assistant
+
+![AI Gmail Email Assistant](screenshot1.jpeg)
