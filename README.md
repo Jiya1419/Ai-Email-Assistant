@@ -41,3 +41,11 @@ This project was developed as an exploration of AI-powered automation and intell
 
 ### Agent Instructions
 ![Agent Instructions](Screenshot%202026-12-27%20212235.png)
+
+## 🔒 Privacy & Security
+
+This project was developed using an AI-powered agent builder with Gmail integration.
+
+For privacy and security reasons, the live Gmail-connected agent is not publicly shared.
+
+This repository showcases the project through screenshots, features, and documentation without providing access to any personal Gmail account or connected services.
